@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>
+      DOM HomeWork  
+    </h1>
+    <p id = "myjoin"></p>
+    <script>
+
+       
+       
+        var person = {
+            name:"John",
+            age:24,
+            city:"New York",
+            job:"Vegetable Seller"
+        }
+         alert("About " + person.name);
+        var vegetables = ["Beetroot", "Cucumber", "Broccoli", "Carrot", "Letuce", "Garlic"];
+
+         document.getElementById("myjoin").innerHTML = vegetables.join(" - ");
+         vegetables.pop()
+
+        document.write("Hi i am " + person.name )
+        document.write("<br>")
+        document.write("I am " + person.age + " years old")
+        document.write("<br>")
+        document.write("I live in " + person.city)
+        document.write("<br>")
+        document.write("My occupation is as a " + person.job)
+        
+         
+    </script>
+</body>
+</html>
